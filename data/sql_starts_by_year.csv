@@ -1,0 +1,43 @@
+area,yr,n
+Breast cancer,2020,164
+Breast cancer,2021,231
+Breast cancer,2022,257
+Breast cancer,2023,356
+Breast cancer,2024,533
+Breast cancer,2025,713
+Breast cancer,2026,813
+Lung cancer,2020,127
+Lung cancer,2021,201
+Lung cancer,2022,260
+Lung cancer,2023,332
+Lung cancer,2024,553
+Lung cancer,2025,708
+Lung cancer,2026,824
+Obesity,2020,38
+Obesity,2021,69
+Obesity,2022,100
+Obesity,2023,184
+Obesity,2024,284
+Obesity,2025,602
+Obesity,2026,845
+Psoriasis,2020,6
+Psoriasis,2021,8
+Psoriasis,2022,10
+Psoriasis,2023,12
+Psoriasis,2024,32
+Psoriasis,2025,89
+Psoriasis,2026,97
+Rheumatoid arthritis,2020,4
+Rheumatoid arthritis,2021,16
+Rheumatoid arthritis,2022,10
+Rheumatoid arthritis,2023,28
+Rheumatoid arthritis,2024,49
+Rheumatoid arthritis,2025,107
+Rheumatoid arthritis,2026,123
+Type 2 diabetes,2020,10
+Type 2 diabetes,2021,30
+Type 2 diabetes,2022,67
+Type 2 diabetes,2023,94
+Type 2 diabetes,2024,210
+Type 2 diabetes,2025,347
+Type 2 diabetes,2026,514

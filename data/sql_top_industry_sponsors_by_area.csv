@@ -1,0 +1,31 @@
+area,sponsor,n
+Breast cancer,AstraZeneca,46
+Breast cancer,Roche / Genentech,28
+Breast cancer,Pfizer,25
+Breast cancer,Eli Lilly,25
+Breast cancer,"Sichuan Baili Pharmaceutical Co., Ltd.",24
+Lung cancer,AstraZeneca,76
+Lung cancer,Merck (MSD),34
+Lung cancer,"Sichuan Baili Pharmaceutical Co., Ltd.",32
+Lung cancer,Pfizer,30
+Lung cancer,Bristol-Myers Squibb,25
+Obesity,Novo Nordisk,62
+Obesity,Eli Lilly,58
+Obesity,Pfizer,20
+Obesity,Amgen,18
+Obesity,AstraZeneca,13
+Psoriasis,Janssen (J&J),16
+Psoriasis,Takeda,7
+Psoriasis,AbbVie,7
+Psoriasis,Bristol-Myers Squibb,6
+Psoriasis,UCB Biopharma SRL,5
+Rheumatoid arthritis,Zimmer Biomet,11
+Rheumatoid arthritis,Novartis,9
+Rheumatoid arthritis,Bristol-Myers Squibb,9
+Rheumatoid arthritis,AbbVie,5
+Rheumatoid arthritis,"China Immunotech (Beijing) Biotechnology Co., Ltd.",4
+Type 2 diabetes,Eli Lilly,31
+Type 2 diabetes,Novo Nordisk,25
+Type 2 diabetes,AstraZeneca,15
+Type 2 diabetes,Roche / Genentech,9
+Type 2 diabetes,Amgen,9

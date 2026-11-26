@@ -1,0 +1,43 @@
+area,phase_group,n
+Breast cancer,"No phase (device, behavioural, etc.)",1446
+Breast cancer,Phase 1,391
+Breast cancer,Phase 1/2,278
+Breast cancer,Phase 2,978
+Breast cancer,Phase 2/3,36
+Breast cancer,Phase 3,419
+Breast cancer,Phase 4,71
+Lung cancer,"No phase (device, behavioural, etc.)",783
+Lung cancer,Phase 1,568
+Lung cancer,Phase 1/2,416
+Lung cancer,Phase 2,1097
+Lung cancer,Phase 2/3,59
+Lung cancer,Phase 3,397
+Lung cancer,Phase 4,54
+Obesity,"No phase (device, behavioural, etc.)",1549
+Obesity,Phase 1,215
+Obesity,Phase 1/2,37
+Obesity,Phase 2,167
+Obesity,Phase 2/3,16
+Obesity,Phase 3,184
+Obesity,Phase 4,129
+Psoriasis,"No phase (device, behavioural, etc.)",75
+Psoriasis,Phase 1,29
+Psoriasis,Phase 1/2,3
+Psoriasis,Phase 2,49
+Psoriasis,Phase 2/3,5
+Psoriasis,Phase 3,66
+Psoriasis,Phase 4,47
+Rheumatoid arthritis,"No phase (device, behavioural, etc.)",144
+Rheumatoid arthritis,Phase 1,76
+Rheumatoid arthritis,Phase 1/2,22
+Rheumatoid arthritis,Phase 2,57
+Rheumatoid arthritis,Phase 2/3,4
+Rheumatoid arthritis,Phase 3,30
+Rheumatoid arthritis,Phase 4,34
+Type 2 diabetes,"No phase (device, behavioural, etc.)",865
+Type 2 diabetes,Phase 1,84
+Type 2 diabetes,Phase 1/2,32
+Type 2 diabetes,Phase 2,107
+Type 2 diabetes,Phase 2/3,9
+Type 2 diabetes,Phase 3,137
+Type 2 diabetes,Phase 4,127
